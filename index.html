@@ -245,6 +245,42 @@
       pointer-events: none;
     }
 
+/* MARCO PREMIUM PARA LA FOTOGRAFÍA DE LEONARDO */
+.imagen-leonardo {
+  display: block;
+
+  width: 245px;
+  height: 310px;
+
+  object-fit: cover;
+  object-position: center center;
+
+  margin: 32px auto 38px;
+  padding: 6px;
+
+  background: #fffdf7;
+
+  border: 1px solid #c5a15e;
+  border-radius: 5px;
+
+  outline: 1px solid rgba(197, 161, 94, .65);
+  outline-offset: 6px;
+
+  box-shadow:
+    0 12px 25px rgba(0, 0, 0, .13),
+    0 25px 45px rgba(23, 61, 48, .12);
+
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.imagen-leonardo:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 18px 30px rgba(0, 0, 0, .16),
+    0 30px 50px rgba(23, 61, 48, .18);
+}
+
     .encabezado-invitacion {
       margin: 0 0 12px;
       color: #a77d36;
@@ -377,6 +413,13 @@
     }
 
     @media (max-width: 480px) {
+
+      .imagen-leonardo {
+  width: 205px;
+  height: 265px;
+  margin: 28px auto 34px;
+}
+
       .pantalla {
         padding: 18px 12px;
       }
@@ -574,9 +617,15 @@
 
       <h2 class="nombre">Leonardo Lugo</h2>
 
+      <!-- IMAGEN DE LEONARDO: coloca lion.png junto a este archivo HTML -->
+      <img
+        src="lion.png"
+        alt="Leonardo Lugo"
+        class="imagen-leonardo"
+      >
+
       <p class="mensaje">
-        Será un día lleno de alegría, abrazos, música y
-        comida.
+        Será un día lleno de alegría, abrazos, música y mucho ambiente.
       </p>
 
       <div class="detalles-evento">
@@ -611,7 +660,7 @@
       </p>
 
       <p class="pie">
-        Cruz de Ataque te recibe con los brazos abiertos.
+        Tu familia y amigos te reciben con los brazos abiertos.
       </p>
 
     </div>
@@ -647,6 +696,10 @@
       behavior: "smooth"
     });
   }
+</script>
+
+</body>
+</html>
 </script>
 
 </body>
